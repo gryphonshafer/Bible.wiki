@@ -2,9 +2,9 @@
 
 Consider the first verse from Titus, chapter 1 as might come out of the previous work phase:
 
-    |1| Paul of God a slave+83+servant+17 and of Jesus Christ an apostle
-    for+65+according+35 faith of elect+54+chosen+46 of God and full knowledge of
-    truth+75+according+25 of godliness.
+    |1| Paul of God a slave+83+servant+17 and of Jesus Christ
+    an apostle for+65+according+35 faith of elect+54+chosen+46 
+    of God and full knowledge of truth+75+according+25 of godliness.
 
 What needs to happen here is for words to be reorganized within their specific phases to bring about a more readable verse. For example, "Paul of God a slave" is better as "Paul, a slave of God".
 
@@ -14,6 +14,7 @@ Sometimes it will be important to add "helper" words to keep the reading smooth.
 
 The final verse from this phase might read as follows:
 
-    |1| Paul, a slave [or ^servant^] of God, and an apostle of Jesus Christ, for [or
-    ^according to^] ^the^ faith of ^the^ elect [or ^chosen^] of God and
-    full knowledge of ^the^ truth of [or ^according to^] godliness.
+    |1| Paul, a slave [or ^servant^] of God, and an apostle 
+    of Jesus Christ, for [or ^according to^] ^the^ faith of 
+    ^the^ elect [or ^chosen^] of God and full knowledge of 
+    ^the^ truth of [or ^according to^] godliness.
