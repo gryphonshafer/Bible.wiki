@@ -1,4 +1,4 @@
-* Home
+* [Home](Home)
 * Mission and Goal
 * Principles
 * Open Bible Markup Language
