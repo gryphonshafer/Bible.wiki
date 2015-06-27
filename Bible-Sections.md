@@ -1,6 +1,4 @@
-﻿# Bible Sections #
-
-For the purposes of organization, the following will be considered the sections of the Bible:
+﻿For the purposes of organization, the following will be considered the sections of the Bible:
 
 **Pentateuch**
 

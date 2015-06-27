@@ -1,3 +1,1 @@
-# Work: Grammar
-
-This is the grammar work page.
+﻿At this stage, final Scripture content is reviewed for grammar. Punctuation is added where appropriate. Block formatting is applied. For example, this is where poetry is put into stanzas and quotes are either quoted with quotation marks or changed to blockquote format.
