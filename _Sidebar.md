@@ -2,6 +2,7 @@
 * [Mission and Goal](Mission-and-Goal)
 * [Translation Principles](Translation-Principles)
 * [Open Bible Markup Language](Open-Bible-Markup-Language)
+* [Bible Sections](Bible-Sections)
 * [Translation Schedule](Translation-Schedule)
 * [Directory Structure](Directory-Structure)
 * [Work Overview](Work-Overview)
