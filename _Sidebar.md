@@ -1,13 +1,13 @@
 * [Home](Home)
 * [Mission and Goal](Mission-and-Goal)
-* Principles
-* Open Bible Markup Language
-* Schedule
-* Directory Structure
-* Work Overview
- * Numbering
- * Rephrasing
- * Crossreferences
- * Footnotes
- * Grammar
- * Review
+* [Principles](Principles)
+* [Open Bible Markup Language](Open-Bible-Markup-Language)
+* [Schedule](Schedule)
+* [Directory Structure](Directory-Structure)
+* [Work Overview](Work-Overview)
+ * [Numbering](Numbering)
+ * [Rephrasing](Rephrasing)
+ * [Crossreferences](Crossreferences)
+ * [Footnotes](Footnotes)
+ * [Grammar](Grammar)
+ * [Review](Review)
