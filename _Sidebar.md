@@ -1,5 +1,5 @@
 * [Home](Home)
-* Mission and Goal
+* [Mission and Goal](Mission-and-Goal)
 * Principles
 * Open Bible Markup Language
 * Schedule
