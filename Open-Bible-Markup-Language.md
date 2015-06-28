@@ -48,3 +48,4 @@ A few things to keep in mind as far as OBML goes:
  * **Line length does not matter.** Lines can be of any length. What OBML understands is "blocks" of content, or paragraphs. Humans writing OBML in a text editor can let the lines wrap automatically by the text editor. OBML computer parses, however, will tend to output blocks of OBML with lines broken at under 80 characters in length.
  * **Spacing does not matter but should exist.** It is entirely possible to write "`|14|Start of verse`"; however, it's more clear to include a space after the verse reference like this: "`|14| Start of verse`"
  * **CRs and FNs should be after punctuation.** All footnotes and crossreferences, being that they are embedded in the text, should be written after all concluding punctuation and a space. See the Jude 1 OBML example above.
+ * FNs should appear before CRs if they exist in the same location with nothing between them.
