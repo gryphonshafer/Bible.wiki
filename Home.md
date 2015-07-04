@@ -12,4 +12,4 @@ This Bible is intended to be a perpetual work in progress. Once the initial tran
 
 ## Participating in the Project ##
 
-If you are interested in participating in the project, please read through the wiki documentation, then contact the project's owner by email. (g@shfr.us) Also, read the [https://mail.wasgod.org/pipermail/trans/2015-July/000001.html](introductory email message) from the listserv list.
+If you are interested in participating in the project, please read through the wiki documentation, then contact the project's owner by email. (g@shfr.us) Also, read the [introductory email message](https://mail.wasgod.org/pipermail/trans/2015-July/000001.html) from the listserv list.
