@@ -13,3 +13,7 @@ This Bible is intended to be a perpetual work in progress. Once the initial tran
 ## Participating in the Project ##
 
 If you are interested in participating in the project, please read through the wiki documentation, then contact the project's owner by email. (g@shfr.us)
+
+Read the following introductory email message:
+
+(https://mail.wasgod.org/pipermail/trans/2015-July/000001.html)[https://mail.wasgod.org/pipermail/trans/2015-July/000001.html]
