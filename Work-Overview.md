@@ -4,9 +4,8 @@
  2. Verse Numbering
  3. Verse Rephrasing
  4. Filtering Crossreferences
- 5. Improving Footnotes
- 6. Grammar and Formatting
- 7. Review and Deliberation
+ 5. Grammar and Formatting
+ 6. Review and Deliberation
 
 ## Linguistic Shepherding ##
 
@@ -23,10 +22,6 @@ With verses marked, the content is still fairly convoluted. While it may be fair
 ## Filtering Crossreferences ##
 
 While the source content is nearly complete by this point, there is still a lot of important work required. This work phase is where crossreferences get added. Software will analyze each verse and generate a set of likely crossreferences for the verse. This list will not necessarily be exhaustive and will have crossreferences that should be omitted.
-
-## Improving Footnotes ##
-
-During this work phase, any additional footnoting is written. Existing footnotes are researched, verified, and edited as appropriate.
 
 ## Grammar and Formatting ##
 
