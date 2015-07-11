@@ -9,6 +9,5 @@
  * [Numbering](Numbering)
  * [Rephrasing](Rephrasing)
  * [Crossreferences](Crossreferences)
- * [Footnotes](Footnotes)
  * [Grammar](Grammar)
  * [Review](Review)
