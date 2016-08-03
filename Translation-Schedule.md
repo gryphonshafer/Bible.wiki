@@ -8,7 +8,7 @@ phases, the exact order will not necessarily be exactly as described here.
  * *Titus - Done*
  * *Philemon - Done*
  * *Jude - Done*
- * 1 Thessalonians
+ * *1 Thessalonians - Partial*
  * 2 Thessalonians
  * 1 John
  * 2 John
@@ -19,7 +19,7 @@ phases, the exact order will not necessarily be exactly as described here.
  * Philippians
  * 1 Peter
  * 2 Peter
- * *James - Partial*
+ * *James - Done*
  * Galatians
  * Ephesians
  * Hebrews
