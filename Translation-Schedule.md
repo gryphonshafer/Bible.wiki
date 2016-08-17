@@ -13,7 +13,7 @@ phases, the exact order will not necessarily be exactly as described here.
  * 1 Thessalonians
  * 2 Thessalonians
 
-## In Process ##
+## Work in Process ##
 
 ### New Testament ###
 
