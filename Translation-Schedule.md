@@ -3,14 +3,26 @@ translate the Bible. The order of chapters will (roughly) be serial from
 chapter 1. Given that work will be conducted in parallel across several work
 phases, the exact order will not necessarily be exactly as described here.
 
-## New Testament ##
+## Done ##
 
- * *Titus - Done*
- * *Philemon - Done*
- * *Jude - Done*
- * *1 Thessalonians - Done*
- * *2 Thessalonians - Done*
+### New Testament ###
+
+ * Titus
+ * Philemon
+ * Jude
+ * 1 Thessalonians
+ * 2 Thessalonians
+
+## In Process ##
+
+### New Testament ###
+
  * 1 John
+
+## To Do ##
+
+### New Testament ###
+
  * 2 John
  * 3 John
  * 1 Timothy
@@ -33,7 +45,7 @@ phases, the exact order will not necessarily be exactly as described here.
  * Matthew
  * Luke
 
-## Old Testament ##
+### Old Testament ###
 
  * Obadiah
  * Haggai
