@@ -8,8 +8,8 @@ phases, the exact order will not necessarily be exactly as described here.
  * *Titus - Done*
  * *Philemon - Done*
  * *Jude - Done*
- * *1 Thessalonians - Partial*
- * 2 Thessalonians
+ * *1 Thessalonians - Done*
+ * *2 Thessalonians - Done*
  * 1 John
  * 2 John
  * 3 John
