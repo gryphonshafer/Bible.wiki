@@ -10,14 +10,16 @@ phases, the exact order will not necessarily be exactly as described here.
  * Titus
  * Philemon
  * Jude
+ * James
  * 1 Thessalonians
- * 2 Thessalonians
 
 ## Work in Process ##
 
 ### New Testament ###
 
+ * 2 Thessalonians
  * 1 John
+ * 1 Peter
 
 ## To Do ##
 
@@ -29,9 +31,7 @@ phases, the exact order will not necessarily be exactly as described here.
  * 2 Timothy
  * Colossians
  * Philippians
- * 1 Peter
  * 2 Peter
- * *James - Done*
  * Galatians
  * Ephesians
  * Hebrews
