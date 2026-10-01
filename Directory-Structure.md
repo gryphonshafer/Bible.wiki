@@ -37,11 +37,3 @@
 Content while being worked upon is located under the "Work" directory. Under that directory, there are subdirectories for each type of work to be done. Files are chapter-based and move between work subdirectories based on what phase of work they need. Once initial translation work is complete for a given chapter, that chapter is published to the "Bible" directory under a testament, section, book subdirectory structure.
 
 Files that are not under subdirectories but are directly under the "Work" directory are files that are being worked on using a different work flow and should be ignored for the purposes of the work flow described in these wiki pages.
-
-## "Claiming" Files ##
-
-Prior to working on a file in a work subdirectory, it's recommended that the worker "claim" the file by putting "`- Username`" at the end of the file's name. This will indicate to others that the particular person is working on that file, and so changes to that file should not be made without first communicating with that person.
-
-## Done Files ##
-
-When the phase of work for a given file is complete, the editor of the file should change it's name to include a "`- Done`" suffix to the file's name. This will help indicate that the file is ready for review and migration to the next work phase.

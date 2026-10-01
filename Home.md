@@ -1,6 +1,6 @@
 # Bible Translation Project #
 
-This is a project to translate the mainstream Protestant Christian Bible directly from multiple ancient Hebrew and Greek sources into English with the aid of modern technology. The goal of the project is to construct a Bible that is readable, grammatically correct, as free from interpretation as possible, and conveys as accurate a modern meaning as possible.
+This is a project to translate the Bible directly from multiple ancient Hebrew and Greek sources into English with the aid of modern technology. The goal of the project is to construct a Bible that is readable, grammatically correct, as free from interpretation as possible, and conveys as accurate a modern meaning as possible.
 
 ## Open Content ##
 
@@ -9,7 +9,3 @@ This Bible both as it is being translated and when the initial translation work 
 ## Perpetual Work in Progress ##
 
 This Bible is intended to be a perpetual work in progress. Once the initial translation work is complete for any given section or chapter, subsequent improvements in the content can be discussed, debated, and introduced. All initial translation work and subsequent perpetual work must be conducted under the operating procedures of this project. All use of the work outside of this project is governed by the aforementioned licensing agreement.
-
-## Participating in the Project ##
-
-If you are interested in participating in the project, please read through the wiki documentation, then contact the project's owner by email. (g@shfr.us) Also, read the [introductory email message](https://mail.wasgod.org/pipermail/trans/2015-July/000001.html) from the listserv list.
